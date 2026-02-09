@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RobloxDev Academy - Aprenda a Criar Jogos no Roblox</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <i class="fas fa-cube"></i>
+                <span class="logo-text">RobloxDev Academy</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#modules">Módulos</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#resources">Recursos</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Torne-se um Desenvolvedor de Jogos Roblox</h1>
+            <p>Aprenda a criar jogos incríveis no Roblox Studio, desde o zero até a publicação. Transforme sua criatividade em realidade e junte-se a milhões de desenvolvedores ao redor do mundo!</p>
+            <a href="#modules" class="cta-button">Começar Agora</a>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" id="studentsCount">0</div>
+                    <div class="stat-label">Estudantes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="projectsCount">0</div>
+                    <div class="stat-label">Projetos Criados</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Conteúdo Gratuito</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Roblox Studio -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Sobre o Roblox Studio</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>O que é Roblox Studio?</h2>
+                    <p><strong>Roblox Studio</strong> é uma poderosa ferramenta de desenvolvimento de jogos que permite criar experiências imersivas em 3D. Com ele, você pode construir mundos virtuais, programar mecânicas de jogo e publicar seus jogos para milhões de jogadores.</p>
+                    <p>Roblox Studio oferece uma interface intuitiva com ferramentas de modelagem 3D, sistema de física avançado e suporte à linguagem de programação Lua. É perfeito para iniciantes que querem aprender desenvolvimento de jogos de forma prática e divertida.</p>
+                    <p>Com mais de 200 milhões de jogadores ativos mensalmente, Roblox é uma das maiores plataformas de jogos do mundo. Criar jogos no Roblox não só é educativo, mas também pode ser uma fonte de renda através do programa DevEx.</p>
+                </div>
+                <div class="demo-video">
+                    <!-- Placeholder for video/GIF -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap de Aprendizado -->
+    <section class="roadmap" id="roadmap">
+        <div class="container">
+            <h2 class="section-title">Roadmap de Aprendizado</h2>
+            <div class="roadmap-container">
+                <div class="roadmap-stage">
+                    <div class="stage-marker">1</div>
+                    <div class="stage-content">
+                        <h3 class="stage-title">Iniciante</h3>
+                        <div class="stage-description">
+                            <p>Introdução ao Roblox Studio, interface básica, ferramentas de modelagem e primeiros scripts em Lua.</p>
+                            <p><strong>Duração:</strong> 2-3 semanas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="roadmap-stage">
+                    <div class="stage-marker">2</div>
+                    <div class="stage-content">
+                        <h3 class="stage-title">Intermediário</h3>
+                        <div class="stage-description">
+                            <p>Programação avançada em Lua, sistemas de jogo complexos, otimização e design de UI/UX.</p>
+                            <p><strong>Duração:</strong> 4-6 semanas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="roadmap-stage">
+                    <div class="stage-marker">3</div>
+                    <div class="stage-content">
+                        <h3 class="stage-title">Avançado</h3>
+                        <div class="stage-description">
+                            <p>Monetização, publicação, gerenciamento de servidores, sistemas multiplayer e otimização profissional.</p>
+                            <p><strong>Duração:</strong> 6-8 semanas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulos de Aprendizado -->
+    <section id="modules">
+        <div class="container">
+            <h2 class="section-title">Módulos de Aprendizado</h2>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div class="module-number">1</div>
+                    <h3 class="module-title">Introdução ao Roblox Studio</h3>
+                    <p class="module-description">Aprenda a interface do Roblox Studio, ferramentas básicas de modelagem, workspace e como criar seu primeiro ambiente 3D.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">2</div>
+                    <h3 class="module-title">Fundamentos de Lua</h3>
+                    <p class="module-description">Domine os conceitos básicos de programação em Lua: variáveis, funções, loops, condicionais e estruturas de dados.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">3</div>
+                    <h3 class="module-title">Criação de Objetos e Terrenos</h3>
+                    <p class="module-description">Aprenda a criar e manipular Parts, fazer unions, usar o terrain editor e construir ambientes complexos.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">4</div>
+                    <h3 class="module-title">Programação de Scripts</h3>
+                    <p class="module-description">Crie scripts para movimento, interações, eventos e RemoteEvents. Aprenda a programar comportamentos dinâmicos.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">5</div>
+                    <h3 class="module-title">Sistemas de Jogo</h3>
+                    <p class="module-description">Desenvolva sistemas de pontuação, inventário, lojas virtuais e cash systems para seus jogos.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">6</div>
+                    <h3 class="module-title">Game Design</h3>
+                    <p class="module-description">Aprenda sobre mecânicas de jogo, balanceamento, UI/UX e como criar experiências envolventes para os jogadores.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="module-card">
+                    <div class="module-number">7</div>
+                    <h3 class="module-title">Publicação e Monetização</h3>
+                    <p class="module-description">Descubra como publicar seu jogo, configurar monetização com DevEx, passes e produtos virtuais.</p>
+                    <div class="module-progress">
+                        <div class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exemplos de Código Interativos -->
+    <section id="code-examples">
+        <div class="container">
+            <h2 class="section-title">Exemplos de Código Interativos</h2>
+            
+            <div class="code-example">
+                <div class="code-header">
+                    <h3 class="code-title">Sistema de Pontuação Básico</h3>
+                    <button class="copy-btn" onclick="copyCode(this)">Copiar Código</button>
+                </div>
+                <div class="code-block">
+                    <span class="code-comment">-- Criar um leaderstats para o jogador</span><br>
+                    <span class="code-keyword">local</span> <span class="code-function">leaderstats</span> = <span class="code-keyword">Instance</span>.<span class="code-function">new</span>(<span class="code-string">"Folder"</span>)<br>
+                    <span class="code-function">leaderstats</span>.<span class="code-function">Name</span> = <span class="code-string">"leaderstats"</span><br>
+                    <br>
+                    <span class="code-keyword">local</span> <span class="code-function">points</span> = <span class="code-keyword">Instance</span>.<span class="code-function">new</span>(<span class="code-string">"IntValue"</span>)<br>
+                    <span class="code-function">points</span>.<span class="code-function">Name</span> = <span class="code-string">"Pontos"</span><br>
+                    <span class="code-function">points</span>.<span class="code-function">Value</span> = <span class="code-number">0</span><br>
+                    <span class="code-function">points</span>.<span class="code-function">Parent</span> = <span class="code-function">leaderstats</span><br>
+                    <br>
+                    <span class="code-comment">-- Função para adicionar pontos</span><br>
+                    <span class="code-keyword">local</span> <span class="code-keyword">function</span> <span class="code-function">addPoints</span>(<span class="code-function">player</span>, <span class="code-function">amount</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">stats</span> = <span class="code-function">player</span>:<span class="code-function">FindFirstChild</span>(<span class="code-string">"leaderstats"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">stats</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">pointsValue</span> = <span class="code-function">stats</span>:<span class="code-function">FindFirstChild</span>(<span class="code-string">"Pontos"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">pointsValue</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">pointsValue</span>.<span class="code-function">Value</span> = <span class="code-function">pointsValue</span>.<span class="code-function">Value</span> + <span class="code-function">amount</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    <span class="code-keyword">end</span>
+                </div>
+            </div>
+            
+            <div class="code-example">
+                <div class="code-header">
+                    <h3 class="code-title">Porta que Abre/Fecha</h3>
+                    <button class="copy-btn" onclick="copyCode(this)">Copiar Código</button>
+                </div>
+                <div class="code-block">
+                    <span class="code-comment">-- Script para porta que abre ao tocar</span><br>
+                    <span class="code-keyword">local</span> <span class="code-function">door</span> = <span class="code-keyword">script</span>.<span class="code-function">Parent</span><br>
+                    <span class="code-keyword">local</span> <span class="code-function">open</span> = <span class="code-keyword">false</span><br>
+                    <br>
+                    <span class="code-keyword">local</span> <span class="code-keyword">function</span> <span class="code-function">onTouch</span>(<span class="code-function">hit</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">humanoid</span> = <span class="code-function">hit</span>:<span class="code-function">FindFirstChildOfClass</span>(<span class="code-string">"Humanoid"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">humanoid</span> <span class="code-keyword">and</span> <span class="code-keyword">not</span> <span class="code-function">open</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">open</span> = <span class="code-keyword">true</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">door</span>:<span class="code-function">TweenPosition</span>(<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">door</span>.<span class="code-function">Position</span> + <span class="code-function">Vector3</span>.<span class="code-function">new</span>(<span class="code-number">0</span>, <span class="code-number">5</span>, <span class="code-number">0</span>),<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"InOut"</span>,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Quad"</span>,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-number">0.5</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">wait</span>(<span class="code-number">3</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">door</span>:<span class="code-function">TweenPosition</span>(<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">door</span>.<span class="code-function">Position</span> - <span class="code-function">Vector3</span>.<span class="code-function">new</span>(<span class="code-number">0</span>, <span class="code-number">5</span>, <span class="code-number">0</span>),<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"InOut"</span>,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Quad"</span>,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-number">0.5</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">open</span> = <span class="code-keyword">false</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    <span class="code-keyword">end</span><br>
+                    <br>
+                    <span class="code-function">door</span>.<span class="code-function">Touched</span>:<span class="code-function">Connect</span>(<span class="code-function">onTouch</span>)
+                </div>
+            </div>
+            
+            <div class="code-example">
+                <div class="code-header">
+                    <h3 class="code-title">Coletáveis (Coins/Gems)</h3>
+                    <button class="copy-btn" onclick="copyCode(this)">Copiar Código</button>
+                </div>
+                <div class="code-block">
+                    <span class="code-comment">-- Script para coletar moedas</span><br>
+                    <span class="code-keyword">local</span> <span class="code-function">coin</span> = <span class="code-keyword">script</span>.<span class="code-function">Parent</span><br>
+                    <br>
+                    <span class="code-keyword">local</span> <span class="code-keyword">function</span> <span class="code-function">onTouch</span>(<span class="code-function">hit</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">player</span> = <span class="code-function">game</span>:<span class="code-function">GetService</span>(<span class="code-string">"Players"</span>):<span class="code-function">GetPlayerFromCharacter</span>(<span class="code-function">hit</span>.<span class="code-function">Parent</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">player</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-comment">-- Adicionar 10 pontos ao jogador</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">leaderstats</span> = <span class="code-function">player</span>:<span class="code-function">FindFirstChild</span>(<span class="code-string">"leaderstats"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">leaderstats</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">local</span> <span class="code-function">coins</span> = <span class="code-function">leaderstats</span>:<span class="code-function">FindFirstChild</span>(<span class="code-string">"Coins"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> <span class="code-function">coins</span> <span class="code-keyword">then</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">coins</span>.<span class="code-function">Value</span> = <span class="code-function">coins</span>.<span class="code-function">Value</span> + <span class="code-number">10</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-comment">-- Destruir a moeda</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">coin</span>:<span class="code-function">Destroy</span>()<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">end</span><br>
+                    <span class="code-keyword">end</span><br>
+                    <br>
+                    <span class="code-function">coin</span>.<span class="code-function">Touched</span>:<span class="code-function">Connect</span>(<span class="code-function">onTouch</span>)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playground de Código -->
+    <section id="playground">
+        <div class="container">
+            <h2 class="section-title">Playground de Código</h2>
+            <div class="playground">
+                <div class="playground-header">
+                    <h3 class="playground-title">Teste seu código Lua aqui!</h3>
+                    <button class="run-btn" onclick="runCode()">▶ Executar</button>
+                </div>
+                <div class="editor-container">
+                    <div class="editor">
+                        <textarea id="codeEditor" placeholder="Digite seu código Lua aqui...">-- Exemplo: Sistema de teleporte
+local player = game.Players.LocalPlayer
+local character = player.Character or player.CharacterAdded:Wait()
+local humanoidRootPart = character:WaitForChild("HumanoidRootPart")
+
+-- Função para teleporte
+local function teleportTo(position)
+    humanoidRootPart.CFrame = CFrame.new(position)
+end
+
+-- Teleporte para uma posição específica
+teleportTo(Vector3.new(0, 50, 0))
+print("Teleportado com sucesso!")</textarea>
+                    </div>
+                    <div class="preview">
+                        <h3 class="preview-title">Resultado:</h3>
+                        <div class="preview-result" id="codeResult">
+                            <p>Clique em "Executar" para ver o resultado do seu código!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Práticos -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projetos Práticos Guiados</h2>
+            
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-number">1</div>
+                    <h3 class="project-title">Obby (Parkour) Simples</h3>
+                </div>
+                <div class="project-steps">
+                    <div class="project-step">
+                        <h4>Crie o ambiente básico</h4>
+                        <p>Use o terrain editor para criar uma plataforma inicial e adicione partes para formar obstáculos.</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Adicione checkpoints</h4>
+                        <p>Crie scripts para salvar a posição do jogador quando ele tocar em checkpoints específicos.</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Implemente sistema de respawn</h4>
+                        <p>Programa um sistema que teleporte o jogador de volta ao último checkpoint quando ele cair.</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Adicione efeitos visuais</h4>
+                        <p>Inclua partículas, sons e mensagens para tornar o jogo mais envolvente.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-number">2</div>
+                    <h3 class="project-title">Simulador de Coleta</h3>
+                </div>
+                <div class="project-steps">
+                    <div class="project-step">
+                        <h4>Crie objetos colecionáveis</h4>
+                        <p>Modele ou importe modelos 3D para serem os itens colecionáveis (moedas, gemas, etc.).</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Programa a coleta</h4>
+                        <p>Escreva scripts que detectem quando o jogador toca nos objetos e os adicionem ao inventário.</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Crie um inventário visual</h4>
+                        <p>Desenvolva uma interface gráfica (GUI) para mostrar os itens coletados pelo jogador.</p>
+                    </div>
+                    <div class="project-step">
+                        <h4>Adicione sistema de pontuação</h4>
+                        <p>Implemente um sistema de pontos que aumenta conforme o jogador coleta mais itens.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Erros Comuns -->
+    <section id="bugs">
+        <div class="container">
+            <h2 class="section-title">Erros Comuns e Soluções</h2>
+            
+            <div class="bug-section">
+                <h3 class="bug-title">❌ Jeito Errado vs ✅ Jeito Certo</h3>
+                
+                <div class="bug-comparison">
+                    <div class="wrong-way">
+                        <h4 class="comparison-title">❌ Jeito Errado</h4>
+                        <p><strong>Problema:</strong> Usar wait() sem tempo limite</p>
+                        <div class="code-block" style="background: #2d2d2d; padding: 1rem; border-radius: 5px; font-size: 0.9rem;">
+                            <span class="code-comment">-- Pode travar se a instância nunca existir</span><br>
+                            <span class="code-keyword">local</span> <span class="code-function">part</span> = <span class="code-function">workspace</span>:<span class="code-function">WaitForChild</span>(<span class="code-string">"Part"</span>)<br>
+                            <span class="code-keyword">wait</span>() <span class="code-comment">-- Sem limite!</span><br>
+                            <span class="code-function">print</span>(<span class="code-string">"Part encontrada!"</span>)
+                        </div>
+                    </div>
+                    
+                    <div class="right-way">
+                        <h4 class="comparison-title">✅ Jeito Certo</h4>
+                        <p><strong>Solução:</strong> Sempre usar timeout</p>
+                        <div class="code-block" style="background: #2d2d2d; padding: 1rem; border-radius: 5px; font-size: 0.9rem;">
+                            <span class="code-comment">-- Usa WaitForChild com timeout</span><br>
+                            <span class="code-keyword">local</span> <span class="code-function">part</span> = <span class="code-function">workspace</span>:<span class="code-function">WaitForChild</span>(<span class="code-string">"Part"</span>, <span class="code-number">5</span>)<br>
+                            <span class="code-keyword">if</span> <span class="code-function">part</span> <span class="code-keyword">then</span><br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">print</span>(<span class="code-string">"Part encontrada!"</span>)<br>
+                            <span class="code-keyword">else</span><br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-function">warn</span>(<span class="code-string">"Part não encontrada!"</span>)<br>
+                            <span class="code-keyword">end</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Interativo -->
+    <section id="quiz">
+        <div class="container">
+            <h2 class="section-title">Quiz Interativo</h2>
+            <div class="quiz-container">
+                <div class="quiz-question" id="quizQuestion">
+                    Qual é a linguagem de programação usada no Roblox?
+                </div>
+                <div class="quiz-options" id="quizOptions">
+                    <div class="quiz-option" onclick="selectOption(this, 1)">Python</div>
+                    <div class="quiz-option" onclick="selectOption(this, 2)">JavaScript</div>
+                    <div class="quiz-option" onclick="selectOption(this, 3)">Lua</div>
+                    <div class="quiz-option" onclick="selectOption(this, 4)">C#</div>
+                </div>
+                <div class="quiz-feedback" id="quizFeedback"></div>
+                <button class="quiz-btn" onclick="nextQuestion()">Próxima Pergunta</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cheat Sheet -->
+    <section id="cheat-sheet">
+        <div class="container">
+            <h2 class="section-title">Cheat Sheet - Referência Rápida</h2>
+            <div class="cheat-sheet">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="cheatSearch" placeholder="Buscar comando ou propriedade...">
+                </div>
+                
+                <div class="cheat-grid">
+                    <div class="cheat-category">
+                        <h3><i class="fas fa-code"></i> Comandos Lua</h3>
+                        <div class="cheat-item">
+                            <span class="cheat-command">print()</span>
+                            <span class="cheat-description">Exibir mensagem no console</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">wait()</span>
+                            <span class="cheat-description">Pausar execução (em segundos)</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">if/then/else</span>
+                            <span class="cheat-description">Estrutura condicional</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">for i=1,10 do</span>
+                            <span class="cheat-description">Loop for</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">function nome()</span>
+                            <span class="cheat-description">Definir função</span>
+                        </div>
+                    </div>
+                    
+                    <div class="cheat-category">
+                        <h3><i class="fas fa-cube"></i> Propriedades de Objetos</h3>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Part.Size</span>
+                            <span class="cheat-description">Tamanho da parte</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Part.Position</span>
+                            <span class="cheat-description">Posição no mundo</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Part.Transparency</span>
+                            <span class="cheat-description">Transparência (0-1)</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Script.Disabled</span>
+                            <span class="cheat-description">Habilitar/desabilitar script</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Player.Name</span>
+                            <span class="cheat-description">Nome do jogador</span>
+                        </div>
+                    </div>
+                    
+                    <div class="cheat-category">
+                        <h3><i class="fas fa-bolt"></i> Eventos Comuns</h3>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Part.Touched</span>
+                            <span class="cheat-description">Quando algo toca</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">ClickDetector.MouseClick</span>
+                            <span class="cheat-description">Quando clica</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Player.CharacterAdded</span>
+                            <span class="cheat-description">Personagem spawnado</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">Tool.Activated</span>
+                            <span class="cheat-description">Ferramenta ativada</span>
+                        </div>
+                        <div class="cheat-item">
+                            <span class="cheat-command">RemoteEvent.OnServerEvent</span>
+                            <span class="cheat-description">Evento servidor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>RobloxDev Academy</h3>
+                <p>Aprenda a criar jogos incríveis no Roblox Studio. Transforme sua criatividade em realidade!</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Links Úteis</h3>
+                <ul class="footer-links">
+                    <li><a href="https://create.roblox.com/docs" target="_blank">Documentação Oficial</a></li>
+                    <li><a href="https://devforum.roblox.com" target="_blank">DevForum</a></li>
+                    <li><a href="https://www.roblox.com/develop" target="_blank">Roblox Studio</a></li>
+                    <li><a href="#">Modelos Gratuitos</a></li>
+                    <li><a href="#">Assets Recomendados</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Categorias</h3>
+                <ul class="footer-links">
+                    <li><a href="#modules">Módulos de Aprendizado</a></li>
+                    <li><a href="#projects">Projetos Práticos</a></li>
+                    <li><a href="#code-examples">Exemplos de Código</a></li>
+                    <li><a href="#quiz">Quiz Interativo</a></li>
+                    <li><a href="#cheat-sheet">Referência Rápida</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-envelope"></i> contato@robloxdevacademy.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> São Paulo, Brasil</li>
+                    <li><a href="#"><i class="fas fa-comments"></i> Suporte</a></li>
+                    <li><a href="#"><i class="fas fa-file-alt"></i> Termos de Uso</a></li>
+                    <li><a href="#"><i class="fas fa-shield-alt"></i> Política de Privacidade</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2026 RobloxDev Academy. Todos os direitos reservados. Este site não é afiliado à Roblox Corporation.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
